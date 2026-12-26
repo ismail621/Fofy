@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>عمارة فوفي</title>
+<meta name="claude:search" content="An Arabic advent calendar drawn as a pink Cairo apartment building at sunset with thirty green-shuttered windows. One window unlocks each day and opens to a short love note, a joke or a line in English. A daily countdown gift page of love messages.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--wall:#f2a596;--shade:#dc8279;--edge:#ffd2c2;--green:#1f7a6b;--deep:#135247;--plum:#4a1736;--glow:#ffe9a8;--red:#d62f4b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#6b2148;color:var(--plum);font:500 17px/1.6 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{background:linear-gradient(#8d2a5a 0,#d9506a 260px,#ff9a76 620px,#ffc99a 1000px);padding-top:30px;position:relative;overflow:hidden}
+header{text-align:center;color:#fff;padding:0 16px;position:relative;z-index:2}
+h1{font:400 clamp(44px,9vw,64px)/1.05 Lalezar,Tajawal,sans-serif;margin:0}
+header p{margin:6px auto 0;max-width:32em}
+.moon{position:absolute;top:34px;left:7%;width:clamp(48px,10vw,92px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fff6dc,#ffdba6)}
+.far{position:absolute;bottom:0;left:0;width:100%;height:560px}
+.b{width:min(94vw,680px);margin:0 auto;position:relative}
+.roof{display:block;width:100%}
+.cornice{height:22px;margin-inline:-8px;background:linear-gradient(var(--edge) 0 7px,var(--wall) 7px 15px,var(--shade) 15px)}
+#grid{background:linear-gradient(to left,var(--wall) 0 88%,var(--shade) 88%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px clamp(7px,2.4vw,24px);padding:22px clamp(9px,3vw,30px) 28px}
+.w{position:relative;aspect-ratio:3/4;border:0;padding:0;background:none;display:block;width:100%}
+.w::after{content:"";position:absolute;inset:auto -5% -8px;height:9px;background:var(--edge);box-shadow:0 5px 0 var(--shade)}
+.in{position:absolute;inset:0;border-radius:50% 50% 0 0/34% 34% 0 0;overflow:hidden;background:var(--glow);border:3px solid var(--edge);perspective:300px}
+.in svg{position:absolute;inset:auto 14% 0;width:72%;height:76%}
+.s{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(var(--green) 0 6px,var(--deep) 6px 8px);border:2px solid var(--deep);transition:transform .7s}
+.s.r{right:0;transform-origin:right}.s.l{left:0;transform-origin:left}
+.on .s{transform:scaleX(.2)}
+.w b{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:#fff3e4;display:grid;place-items:center;font:400 20px/1 Lalezar,Tajawal;padding-top:3px;transition:top .5s}
+.on b{top:auto;bottom:-22px;transform:translateX(-50%);width:28px;height:28px;font-size:16px;z-index:1}
+.lock .s{filter:saturate(.75) brightness(.86)}
+.now b{background:var(--red);color:#fff}
+.now:not(.on){animation:nudge 2.4s infinite}
+@keyframes nudge{0%,80%,100%{transform:none}86%{transform:rotate(-2.5deg)}93%{transform:rotate(2.5deg)}}
+.no{animation:no .35s}@keyframes no{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.shop{display:block;width:100%}
+.street{height:46px;background:linear-gradient(#e9b59b 0 12px,#6b2148 12px);position:relative}
+footer{background:#6b2148;color:#ffe3d6;text-align:center;padding:4px 16px 34px}footer p{margin:0}
+#toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--plum);color:#fff;padding:12px 20px;border-radius:12px;width:max-content;max-width:90vw;text-align:center;z-index:5}
+#toast:empty{display:none}
+</style>
+<main>
+<div class="moon"></div>
+<svg class="far" viewBox="0 0 800 560" preserveAspectRatio="none" aria-hidden="true"><path fill="#ee7d70" d="M0 560V210h70v-40h60v70h50V120h20v-30h6v30h20v150h90V190h110v60h60V150h70v80h40V110q22-45 44 0v90h70V170h90v390z"/><path fill="#d9626a" d="M0 560V330h90v-50h80v80h400v-60h90v40h60v-80h80v300z"/></svg>
+<header><h1>عمارة فوفي</h1><p>تلاتين شباك، كل يوم واحد يفتح. <span id="st"></span></p></header>
+<div class="b">
+<svg class="roof" viewBox="0 0 680 120" aria-hidden="true">
+<path d="M20 120V84h70v36z" fill="#b9505c"/><path d="M28 84V40q27-16 54 0v44z" fill="#f7d9c4"/><path d="M62 34q14 2 20 6v44H62z" fill="#d9a894"/>
+<path d="M150 120V40M430 120V40" stroke="#4a1736" stroke-width="5"/><path d="M150 46Q290 74 430 46" fill="none" stroke="#4a1736" stroke-width="2"/>
+<path d="M180 52l34 5-3 42-34-5z" fill="#fff3e4"/><path d="M230 58l10 2 8-1 12 1 8 1 10 12-9 5-3-4v26h-28V74l-4 4-9-6z" fill="#d62f4b"/><path d="M292 60h30l4 44h-13l-5-28-6 28h-13z" fill="#1f7a6b"/><path d="M342 59l40-5 3 34-40 5z" fill="#ffdba6"/>
+<path d="M520 120l12-32" stroke="#4a1736" stroke-width="6"/><path d="M494 52q-6 46 52 50z" fill="#fff3e4"/><path d="M494 52l52 50" stroke="#d9a894" stroke-width="3"/><path d="M520 78l22-24" stroke="#4a1736" stroke-width="3"/><circle cx="543" cy="53" r="5" fill="#4a1736"/>
+<path d="M592 120q-6-30 12-38l-2-14 10 7h10l9-7-1 16q10 14 4 36z" fill="#4a1736"/><path d="M632 118q22-4 14-28" fill="none" stroke="#4a1736" stroke-width="6" stroke-linecap="round"/>
+</svg>
+<div class="cornice"></div>
+<div id="grid"></div>
+<div class="cornice"></div>
+<svg class="shop" viewBox="0 0 680 170" role="img" aria-label="مدخل العمارة وكشك ورد"><path fill="#c96a6b" d="M0 0h680v170H0z"/>
+<path d="M280 170V70q60-62 120 0v100z" fill="#ffd2c2"/><path d="M292 170V76q48-50 96 0v94z" fill="#135247"/><path d="M340 54v116" stroke="#ffd2c2" stroke-width="3"/><path d="M304 88h26v44h-26zM350 88h26v44h-26z" fill="#ffe9a8"/>
+<path d="M40 58h190v112H40z" fill="#4a1736"/><path d="M52 80h166v52H52z" fill="#ffe9a8"/>
+<g fill="#1f7a6b"><path d="M66 132l10-34 10 34zM106 132l10-34 10 34zM146 132l10-34 10 34zM184 132l10-34 10 34z"/></g><g fill="#d62f4b"><circle cx="76" cy="98" r="12"/><circle cx="156" cy="98" r="12"/></g><g fill="#ee7d70"><circle cx="116" cy="98" r="12"/><circle cx="194" cy="98" r="12"/></g>
+<path d="M30 34h210l12 34H18z" fill="#fff3e4"/><path d="M72 34h42l-4 34H64zM156 34h42l7 34h-47z" fill="#d62f4b"/>
+<path d="M450 58h190v112H450z" fill="#ffd2c2"/><path d="M462 70h166v100H462z" fill="#1f7a6b"/><path d="M462 88h166M462 106h166M462 124h166M462 142h166" stroke="#135247" stroke-width="4"/><path d="M450 28h190v32H450z" fill="#4a1736"/><text x="545" y="51" text-anchor="middle" font-family="Lalezar,Tajawal" font-size="22" fill="#ffe9a8">بقالة الفرح</text></svg>
+</div>
+<div class="street"></div>
+</main>
+<footer><p>من إسماعيل، لفرح</p></footer>
+<div id="toast" role="status"></div>
+<style>
+dialog{border:0;padding:0;background:none;width:min(92vw,440px);max-width:none;color:var(--plum);overflow:visible}
+dialog::backdrop{background:#3a102bd9}
+.big{position:relative;background:var(--glow);border:9px solid var(--edge);border-radius:50% 50% 0 0/22% 22% 0 0;min-height:440px;padding:74px 48px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;overflow:hidden}
+.big .s{width:50%;transform:scaleX(.075)}
+dialog[open] .s{animation:op .9s both}@keyframes op{from{transform:none}}
+.big>small{font-size:15px}
+#msg{font:500 22px/1.6 Tajawal,Tahoma;margin:0;white-space:pre-line}
+#msg[dir=ltr]{font-size:23px}
+#ic{width:84px;height:84px}
+#x{background:var(--red);color:#fff;border:0;border-radius:10px;min-height:46px;padding:8px 26px;font-weight:700;position:relative}
+.sill{height:18px;margin-inline:-10px;background:var(--edge);border-bottom:6px solid var(--shade)}
+</style>
+<dialog id="d" aria-labelledby="day"><div class="big"><i class="s r"></i><i class="s l"></i><svg id="ic" viewBox="0 0 60 60" aria-hidden="true"></svg><small id="day"></small><p id="msg"></p><button id="x">اقفلي الشباك</button></div><div class="sill"></div></dialog>
+<script>
+{
+const START=[2026,11,26];
+const M=[
+"فوفي، العمارة دي كلها بتاعتك.\nتلاتين شباك، وكل يوم هتفتحي واحد تلاقيني مستنيكي وراه.\nوأول شباك عشان أقولك: بحبك.",
+"فيه ناس بتصحى على قهوة، وأنا بصحى على أمل إنك تكوني رديتي على الرسالة.",
+"Your name means joy.\nWhoever chose it knew exactly who was coming.",
+"سألوني إيه أحلى فرح حضرته؟\nقلتلهم ده مش بيتحضر، ده بكلمه كل يوم.",
+"محضر رسمي:\nتم ضبط المدعو إسماعيل وهو مبتسم للموبايل لوحده.\nالسبب: فوفي.\nالحكم: مؤبد معاكي.",
+"آخر يوم في السنة.\nفيه حاجات كتير هسيبها ورايا، بس إنتي الحاجة اللي واخدها معايا للسنة الجاية، واللي بعدها.",
+"Happy New Year, Fofy.\nNew year, same favourite person.",
+"لما بتضحكي بنسى كنت بقول إيه.\nولو كنت بقول حاجة مهمة، بنساها أسرع.",
+"لو الزعل رياضة كنتي جبتي فيها دهب.\nولو الصلح رياضة كنت أنا كابتن المنتخب.",
+"I don't need a perfect day.\nI just need a normal one with you in it.",
+"النهارده من غير مقدمات ولا قفشات.\nوحشتيني، وبس.",
+"فوفي كلمة من أربع حروف، ومع ذلك واخدة مساحة في دماغي أكتر من المنهج كله.",
+"أنا مش شاطر أوي في الكلام الحلو، بس إنتي بتخليني أحاول.\nوده لوحده المفروض يقولك كتير.",
+"You are my favourite notification.",
+"وصلنا نص العمارة!\nلو تعبتي من السلم اقعدي ارتاحي، أنا شايلك في قلبي من أول دور أصلا.",
+"بحبك زي ما إنتي.\nمش نسخة أهدى، ولا أعقل، ولا أشيك.\nإنتي كده بالظبط.",
+"سؤال النهارده: مين أحلى واحدة في الدنيا؟\nأ) فوفي\nب) فرح\nج) أ و ب\nكل الإجابات صح.",
+"Some people look for home in a place.\nI found mine in a person.\n(A person who would definitely steal my fries.)",
+"اليوم اللي بكلمك فيه بيعدي في ثانية.\nواليوم اللي مبكلمكيش فيه بيعدي زي محاضرة الساعة تمانية الصبح.",
+"لو يومك كان تقيل، سيبيه هنا على الشباك وادخلي ارتاحي.\nبكرة أخف، وأنا موجود.",
+"إعلان وظيفة:\nمطلوب واحدة اسمها فرح، دلعها فوفي، وضحكتها بتنور المكان.\nالوظيفة اتشغلت خلاص، أنا بس بتباهى.",
+"If I could save only one sound, it would be your laugh.",
+"شكرا على كل مرة سمعتيني فيها وأنا نفسي مش فاهم عايز أقول إيه.",
+"بحبك قد المسافة من إسكندرية لأسوان.\nرايح جاي.\nفي عربية من غير تكييف.",
+"فيه ناس بتدخل حياتك تسلم وتمشي.\nإنتي دخلتي، ونورتي، وغيرتي مكان العفش كمان.",
+"I like who I am when I'm with you.",
+"قانون النهارده:\nلو إنتي زعلانة، يبقى أنا غلطان.\nولو مش زعلانة، أنا برضه آسف، احتياطي.",
+"نفسي نكبر ونفضل نضحك على نفس الحاجات الهبلة، ومحدش غيرنا فاهم بنضحك على إيه.",
+"باقي شباك واحد.\nمتبصيش عليه دلوقتي.\n\nبصيتي؟ كنت عارف.",
+"آخر شباك يا فوفي.\nتلاتين يوم بقول نفس الحاجة بتلاتين طريقة، فخليني أقولها على طول:\nبحبك يا فرح.\n\nإسماعيل"];
+const I=[
+'<path d="M30 54C2 34 6 12 20 12q8 0 10 9 2-9 10-9c14 0 18 22-10 42z" fill="#d62f4b"/><path d="M14 24q1-7 7-7" fill="none" stroke="#ff9aa6" stroke-width="3" stroke-linecap="round"/>',
+'<path d="M12 24h30v20q0 14-15 14T12 44z" fill="#d62f4b"/><path d="M42 29q12 0 10 10-2 8-11 8" fill="none" stroke="#d62f4b" stroke-width="5"/><path d="M21 18q-5-6 0-11M32 18q-5-6 0-11" fill="none" stroke="#dc8279" stroke-width="3" stroke-linecap="round"/>',
+'<path d="M16 60q-6-26 6-34l-3-15 10 7h8l9-7-2 17q10 10 6 32z" fill="#4a1736"/><circle cx="28" cy="28" r="2.5" fill="#ffe9a8"/><circle cx="38" cy="28" r="2.5" fill="#ffe9a8"/>',
+'<path d="M30 42V22M30 36Q14 36 14 24q14 0 16 12Q32 22 47 22q0 14-17 14" fill="#1f7a6b" stroke="#1f7a6b" stroke-width="3"/><circle cx="30" cy="16" r="9" fill="#ee7d70"/><circle cx="30" cy="16" r="3.5" fill="#fff3e4"/><path d="M17 42h26l-4 18H21z" fill="#b9505c"/>',
+'<path d="M8 18h44v32H8z" fill="#fff"/><path d="M8 18l22 18 22-18" fill="none" stroke="#dc8279" stroke-width="3"/><path d="M30 44c-9-6-7-13-3-13q2 0 3 3 1-3 3-3c4 0 6 7-3 13z" fill="#d62f4b"/>'];
+const $=i=>document.getElementById(i),ar=n=>n.toLocaleString('ar-EG'),K='fofy-open';
+let open=[];try{open=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+const all=()=>location.hash==='#esmail';
+const today=()=>{const n=new Date();return Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(...START))/864e5)+1};
+const date=i=>new Date(START[0],START[1],START[2]+i).toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long'});
+$('grid').innerHTML=M.map((_,i)=>`<button class="w" id="w${i}" data-i="${i}"><span class="in"><svg viewBox="0 0 60 60" preserveAspectRatio="xMidYMax meet" aria-hidden="true">${I[i%5]}</svg><i class="s r"></i><i class="s l"></i></span><b>${ar(i+1)}</b></button>`).join('');
+let last;
+const paint=()=>{const t=last=today();
+ M.forEach((_,i)=>{const w=$('w'+i),lock=!all()&&i+1>t,on=!lock&&open.includes(i);
+  w.classList.toggle('lock',lock);w.classList.toggle('on',on);w.classList.toggle('now',i+1===t);
+  w.setAttribute('aria-label',`شباك ${ar(i+1)}، ${date(i)}، ${lock?'لسه مقفول':on?'مفتوح':'جاهز يتفتح'}`)});
+ $('st').textContent=all()?'وضع المعاينة: كل الشبابيك مفتوحة.':t>=30?'كلهم بقوا بتوعك.':open.includes(t-1)?'شباك بكرة مستنيكي.':`النهارده دور شباك ${ar(Math.max(t,1))}.`};
+const nag=["لسه يا فوفي، الصبر حلو","عيب، ده لسه معاده مجاش","البواب شايفك على فكرة","بتغشي؟ إسماعيل هيعرف"];
+let n=0,tm;
+$('grid').onclick=e=>{const w=e.target.closest('.w');if(!w)return;const i=+w.dataset.i;
+ if(!all()&&i+1>today()){w.classList.remove('no');void w.offsetWidth;w.classList.add('no');
+  $('toast').textContent=`${nag[n++%4]}. يفتح ${date(i)}.`;clearTimeout(tm);tm=setTimeout(()=>$('toast').textContent='',3200);return}
+ $('toast').textContent='';
+ if(!open.includes(i)){open.push(i);if(!all())try{localStorage.setItem(K,JSON.stringify(open))}catch(e){}}
+ $('day').textContent=`شباك ${ar(i+1)}، ${date(i)}`;$('msg').textContent=M[i];
+ const en=/^[A-Z]/.test(M[i]);$('msg').dir=en?'ltr':'rtl';$('msg').lang=en?'en':'ar';
+ $('ic').innerHTML=I[i%5];paint();$('d').showModal()};
+$('x').onclick=()=>$('d').close();
+$('d').onclick=e=>{if(e.target===$('d'))$('d').close()};
+addEventListener('hashchange',paint);
+setInterval(()=>{if(today()!==last)paint()},30000);
+paint();
+}
+</script>
+</body></html>
